@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>럭키드로우 · 화면 미리보기</title>
+<style>
+  :root{
+    --bg:#070b18; --card:#111634; --line:#2a3158; --ink:#F4F6FF; --mut:#9AA3C7;
+    --gold:#FFD166; --gold2:#F5A623; --violet:#7C5CFF;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:
+    radial-gradient(120% 50% at 15% -5%, rgba(124,92,255,.35), transparent 60%),
+    radial-gradient(90% 40% at 100% 0%, rgba(255,111,181,.22), transparent 55%),
+    var(--bg);
+    color:var(--ink);font-family:'Malgun Gothic','맑은 고딕',system-ui,-apple-system,sans-serif;}
+  .wrap{max-width:1100px;margin:0 auto;padding:28px 18px 64px}
+  .top{display:flex;flex-direction:column;gap:10px;margin-bottom:22px}
+  .eyebrow{font-size:12px;letter-spacing:.24em;font-weight:800;color:var(--gold)}
+  h1{margin:0;font-size:30px;line-height:1.2;letter-spacing:-.02em}
+  .sub{color:var(--mut);font-size:14.5px;line-height:1.6;margin:0}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .btn{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px;border-radius:14px;
+    font-size:14.5px;font-weight:800;text-decoration:none;border:1px solid transparent}
+  .btn.gold{background:linear-gradient(135deg,#FFE08A,#FFD166 40%,#F5A623);color:#2A1B00}
+  .btn.ghost{background:rgba(255,255,255,.06);color:var(--ink);border-color:var(--line)}
+  .btn.violet{background:linear-gradient(135deg,#9C7BFF,#6C46F0);color:#fff;box-shadow:0 12px 30px rgba(108,70,240,.35)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:26px}
+  .qrbox{display:flex;align-items:center;gap:14px;margin-top:16px;padding:12px 14px;border-radius:16px;
+    background:rgba(255,255,255,.04);border:1px solid var(--line);max-width:420px}
+  .qrbox img{width:78px;height:78px;background:#fff;border-radius:12px;padding:5px;flex:0 0 auto}
+  .qrbox b{display:block;font-size:14px}
+  .qrbox span{display:block;font-size:12px;color:var(--mut);margin-top:4px;line-height:1.5}
+  .card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
+    border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:10px}
+  .card img{width:100%;height:auto;display:block;border-radius:12px;background:#05070f}
+  .cap{display:flex;align-items:baseline;gap:8px;padding:2px 4px 4px}
+  .cap b{font-size:14.5px}
+  .cap span{font-size:12px;color:var(--mut)}
+  .note{margin-top:26px;padding:16px 18px;border-radius:16px;border:1px dashed var(--line);
+    background:rgba(255,255,255,.03);color:var(--mut);font-size:12.5px;line-height:1.7}
+  .note b{color:#D9DEFA}
+  footer{margin-top:22px;color:#5f6890;font-size:11.5px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="eyebrow">LUCKY DRAW · MOBILE APP</div>
+    <h1>럭키드로우 화면 미리보기</h1>
+    <p class="sub">엑셀(이름 · 희망선물 · 상품이미지)을 올리면, 각 참가자의 희망선물이 나오는 추첨 앱입니다.<br>
+    아래는 구현 전 화면 시안입니다. 모바일에서 세로로 넘겨 보세요.</p>
+    <div class="actions">
+      <a class="btn violet" href="index.html">🚀 앱 실행하기</a>
+      <a class="btn gold" href="lucky_draw_template.xlsx" download>⬇ 엑셀 템플릿 내려받기</a>
+      <a class="btn ghost" href="img/overview.jpg" target="_blank" rel="noopener">전체 화면 한눈에 보기</a>
+    </div>
+</div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><img src="img/upload.jpg" alt="명단 업로드 화면"><div class="cap"><b>0. 명단 업로드</b><span>관리자</span></div></div>
+    <div class="card"><img src="img/main.jpg" alt="메인 화면"><div class="cap"><b>1. 메인</b><span>추첨 시작</span></div></div>
+    <div class="card"><img src="img/list.jpg" alt="참가자 리스트"><div class="cap"><b>2. 참가자 리스트</b><span>13명</span></div></div>
+    <div class="card"><img src="img/draw.jpg" alt="개인 추첨 화면"><div class="cap"><b>3. 개인 추첨</b><span>시작 전</span></div></div>
+    <div class="card"><img src="img/spin.jpg" alt="회전 중 화면"><div class="cap"><b>4. 회전 중</b><span>감속 연출</span></div></div>
+    <div class="card"><img src="img/result.jpg" alt="당첨 결과 화면"><div class="cap"><b>5. 당첨 결과</b><span>따당</span></div></div>
+  </div>
+
+  <div class="note">
+    <b>엑셀 사용법</b><br>
+    · 첫 시트의 <b>A열 이름 / B열 희망선물 / C열 상품이미지</b>만 읽습니다.<br>
+    · C열에 상품 사진을 넣으면 추첨 릴과 결과 화면에 그 사진이 표시됩니다. (사진이 없으면 기본 이미지)<br>
+    · 지금 템플릿의 상품 사진은 <b>예시(Twemoji, CC-BY 4.0)</b>입니다. 실제 상품 사진으로 교체해 주세요.<br>
+    · 참가자 1명당 1행, 13명 예시가 들어 있습니다.
+  </div>
+
+  <footer>
+    화면 시안 · 럭키드로우 웹앱 프로젝트<br>
+    상품 예시 이미지: Twemoji (CC-BY 4.0, twitter/twemoji)
+  </footer>
+</div>
+</body>
+</html>
